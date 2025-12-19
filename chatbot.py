@@ -1,6 +1,9 @@
 # save as: chatbot_api.py (NO FLASK-CORS VERSION)
 
 import nltk
+
+nltk.download('punkt')
+nltk.download('punkt_tab')
 import numpy as np
 import string
 import warnings
@@ -467,7 +470,7 @@ if __name__ == "__main__":
     
     # Jalankan server
     app.run(
-        debug=True, 
+        debug=False, 
         host='0.0.0.0', 
         port=5000
     )
